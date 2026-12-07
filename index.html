@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>USP CYBER LAB | Made By Ali Mushar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="logo" title="USP Cyber Lab Logo">LOGO</div>
+  <div><h1 id="brand"></h1><div class="by">Made By <b>Ali Mushar</b></div></div>
+  <div class="sp"></div>
+  <input id="player" type="text" value="Ali Mushar" maxlength="40" aria-label="Player name" class="player-input">
+  <div id="score"></div>
+  <button class="g" id="lbBtn" type="button">Leaderboard</button>
+  <button class="g" id="reset" type="button">Reset progress</button>
+</header>
+<main><nav id="nav" aria-label="Missions"></nav><section id="view" tabindex="-1"></section></main>
+<footer><span>Made By <b>Ali Mushar</b> · All targets and data are fictional · Practise only on systems you own or are authorised to test</span><button class="g" id="vaultBtn" type="button">Source vault</button></footer>
+<dialog id="vault"><form method="dialog" id="vf"><h2 class="vault-title">Source vault</h2><p class="hint">Backend-verified lab architecture info.</p><div class="row"><button type="button" id="pwGo">Inspect architecture</button><button class="g" value="x">Close</button></div><div class="msg" id="pwMsg"></div><pre id="snip" hidden></pre></form></dialog>
+<dialog id="lbModal"><h2 class="vault-title">Leaderboard</h2><pre id="lbOut">Loading...</pre><div class="row"><button class="g" id="lbClose" type="button">Close</button></div></dialog>
+
+<script src="script.js" defer></script>
+</body>
+</html>
